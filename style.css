@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(./BG.png);
+    background-size: cover;
+}
+
+.mainAlign {
+    width: 80%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.LogosCont {
+    width: 1000px;
+    height: 50%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.LogosCont img {
+    width: 220px;
+    height: 220px;
+}
+
+.TextCont {
+    width: 900px;
+    height: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.input {
+    width: 120px;
+    height: 90%;
+    border: 5px solid wheat;
+    border-radius: 8px;
+    background-color: rgba(245, 222, 179, 0.821);
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    
+}
+
+.input input {
+    width: 100%;
+    height: 100%;
+    color: #010573;
+    font-weight: 900;
+    font-size: 100px;    
+    border: none;
+    outline: none;  
+    background: transparent;
+    text-align: center;
+    margin-left: 10px;
+}
